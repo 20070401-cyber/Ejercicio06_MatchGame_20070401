@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Ejercicio06_MatchGame_20070401.MainPage">
+
+    <Grid x:Name="mainGrid">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <Label Text="?" FontSize="36" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+             <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        
+        <Label Text="?" FontSize="36" Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+            <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        
+        <Label Text="?" FontSize="36" Grid.Column="2" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+            <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Column="3" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Label Text="?" FontSize="36" Grid.Row="1" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="1" Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="1" Grid.Column="2" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="1" Grid.Column="3" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Label Text="?" FontSize="36" Grid.Row="2" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="2" Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="2" Grid.Column="2" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="2" Grid.Column="3" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Label Text="?" FontSize="36" Grid.Row="3" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="3" Grid.Column="1" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="3" Grid.Column="2" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+        <Label Text="?" FontSize="36" Grid.Row="3" Grid.Column="3" HorizontalOptions="Center" VerticalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="Label_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Label x:Name="timeLabel" Text="Elapsed time" FontSize="36"
+               HorizontalOptions="Center" VerticalOptions="Center"
+               Grid.Row="4" Grid.ColumnSpan="4">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="TimeLabel_Tapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+    </Grid>
+</ContentPage>
